@@ -1,0 +1,46 @@
+{
+  "transcript": "Try again, what is in my hand?",
+  "action": "identify",
+  "normalized_target": "held object",
+  "answer": "You're holding a computer mouse.",
+  "detached_camera_answer": "You're holding a computer mouse.",
+  "spoken_answers": [
+    "You're holding a computer mouse."
+  ],
+  "held_state": "detected",
+  "data_source": "Grounding DINO Tiny · CUDA",
+  "object_name": "computer mouse",
+  "object_id": 1,
+  "displayed_box_xyxy": [
+    551.111083984375,
+    469.3333435058594,
+    824.888916015625,
+    629.3333129882812
+  ],
+  "readout": "idle",
+  "pan_deg": null,
+  "elapsed_seconds": 16.78,
+  "passed": true,
+  "question": "Try again, what is in my hand?",
+  "controls": [
+    "Record voice",
+    "Send voice"
+  ],
+  "method": "Synthesized English question via the real Record voice / Send voice and offline Whisper controls. Real hand and object detectors processed a frozen, raw C270 frame. All camera, microphone and motor I/O was isolated. Windows SAPI rendered the spoken answer to a file.",
+  "bundled_input": "raw-c270.jpg",
+  "raw_frame_sha256": "5aff012fcf470690491f12c867e54151d454396b50195f99a2de609357ab5285",
+  "native_resolution": [
+    1280,
+    960
+  ],
+  "manual_reference_box_xyxy": [
+    550,
+    475,
+    820,
+    620
+  ],
+  "mouse_box_iou": 0.887,
+  "serial_open_attempts": 0,
+  "speech_seconds": 2.5,
+  "peak_pcm16": 30469
+}

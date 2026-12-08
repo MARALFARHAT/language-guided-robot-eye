@@ -1,0 +1,11 @@
+started_utc,dry_run,intent,seen,choice,selector,start_pan_deg,start_tilt_deg,locked,seconds_to_lock,distance_mm,tracking_frames,matched_frames,loss_events,end_reason
+2026-12-08T06:53:04+00:00,0,find something I can drink from,bean bag chair|cream pitcher|dollhouse|glass box|insulated cup|pizza cutter|pouch,insulated cup,keywords,90,90,0,,,71,64,5,horizontal_only
+2026-12-08T06:53:09+00:00,0,find something I can drink from,clutch bag|cup|insulated cup|iphone|playroom|pouch|shoe box|showcase|smartphone|swivel chair,cup,keywords,118,90,0,,,41,40,1,horizontal_only
+2026-12-08T06:53:13+00:00,0,find something I can drink from,chiffonier|clutch bag|cup|dollhouse|lip balm|plate|shoe box|toy car,cup,keywords,138,90,0,,,39,38,1,horizontal_only
+2026-12-08T06:53:16+00:00,0,find something I can drink from,appliance|clutch bag|contain|cup|grocery bag|humidifier|insulated cup|stuffed toy,cup,keywords,123,90,0,,,38,38,0,horizontal_only
+2026-12-08T06:53:20+00:00,0,find something I can drink from,clutch bag|cup|dollhouse|hassock|laundry room|lip balm|plate|pouch|shoe box|stuffed toy|toy car,cup,keywords,142,90,0,,,34,33,1,horizontal_only
+2026-12-08T06:53:23+00:00,0,find something I can drink from,appliance|chair|clutch bag|insulated cup|lip balm|pouch|storage box|toy gun,insulated cup,keywords,128,90,0,,,41,41,0,horizontal_only
+2026-12-08T06:53:27+00:00,0,find something I can drink from,clutch bag|cup|laundry room|lip balm|shoe box|stuffed toy|tablet computer,cup,keywords,145,90,0,,,36,35,1,horizontal_only
+2026-12-08T06:53:30+00:00,0,find something I can drink from,appliance|humidifier|insulated cup|phone,insulated cup,keywords,127,90,0,,,36,36,0,horizontal_only
+2026-12-08T06:53:33+00:00,0,find something I can drink from,DVD|clutch bag|cup|dollhouse|laundry room|pouch|shoe box,cup,keywords,143,90,0,,,34,33,1,horizontal_only
+2026-12-08T06:53:37+00:00,0,find something I can drink from,appliance|bag|clutch bag|cup|humidifier|insulated cup|storage box|toy car,cup,keywords,129,90,0,,,39,39,0,horizontal_only

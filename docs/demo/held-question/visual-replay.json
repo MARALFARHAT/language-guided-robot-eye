@@ -1,0 +1,273 @@
+{
+  "method": "Six clean, previously unseen C270 exposures of the same physical mouse on the user's palm, taken about two seconds apart. The detector received camera pixels only. Baseline ran on the identical images. A separate test used the displayed camera portion of the user's screenshot after masking the old detector's text and box corners. Empty-palm and prior object controls use saved camera images.",
+  "reference": "The stored visual example is a labeled crop from an earlier independent mouse session, not one of the six test views. The earlier reference exposure (prev-mouse) is recorded only as a sanity check.",
+  "labels": "All six new exposures show the mouse. Frame 5 is motion-blurred. A correct label with a box, an uncertain answer, and a wrong label are counted separately.",
+  "baseline_six": {
+    "correct": 1,
+    "abstained": 2,
+    "wrong": 3
+  },
+  "updated_six": {
+    "correct": 5,
+    "abstained": 1,
+    "wrong": 0
+  },
+  "contact_sheet": "six-mouse-views.jpg",
+  "results": [
+    {
+      "frame": "new-1",
+      "state": "detected",
+      "answer": "You're holding a computer mouse.",
+      "boxes": [
+        [
+          "computer mouse",
+          [
+            303,
+            513,
+            652,
+            768
+          ]
+        ]
+      ],
+      "seconds": 6.37,
+      "baseline_answer": "You're holding a computer mouse.",
+      "sha256": "87760143333a049c61092c6915261d4f3292d209c9ca0af8010fa1c1a2b41e9c"
+    },
+    {
+      "frame": "new-2",
+      "state": "detected",
+      "answer": "You're holding a computer mouse.",
+      "boxes": [
+        [
+          "computer mouse",
+          [
+            335,
+            620,
+            618,
+            816
+          ]
+        ]
+      ],
+      "seconds": 3.29,
+      "baseline_answer": "I see more than one possible item. Show one at a time.",
+      "sha256": "ac6d8329bfaabcfa8b47bec6533079837b3c1b183add0a4fbf4575f54c9dc821"
+    },
+    {
+      "frame": "new-3",
+      "state": "detected",
+      "answer": "You're holding a computer mouse.",
+      "boxes": [
+        [
+          "computer mouse",
+          [
+            327,
+            601,
+            619,
+            792
+          ]
+        ]
+      ],
+      "seconds": 2.76,
+      "baseline_answer": "I see more than one possible item. Show one at a time.",
+      "sha256": "b08490d764e8dc4ccb0debadaa1ba480dd5827c9e3860ed72e9efb35623fd6b2"
+    },
+    {
+      "frame": "new-4",
+      "state": "detected",
+      "answer": "You're holding a computer mouse.",
+      "boxes": [
+        [
+          "computer mouse",
+          [
+            552,
+            469,
+            824,
+            629
+          ]
+        ]
+      ],
+      "seconds": 1.88,
+      "baseline_answer": "You're holding a bowling ball.",
+      "sha256": "5aff012fcf470690491f12c867e54151d454396b50195f99a2de609357ab5285"
+    },
+    {
+      "frame": "new-5",
+      "state": "uncertain",
+      "answer": "I see your hand. I can't tell what you're holding yet.",
+      "boxes": [],
+      "seconds": 2.44,
+      "baseline_answer": "You're holding a barbie.",
+      "sha256": "3e777fb930e2d8c25bab882ffcc88f5bc48ba78d0aceb0b1b3299f7bd0569c9f"
+    },
+    {
+      "frame": "new-6",
+      "state": "detected",
+      "answer": "You're holding a computer mouse.",
+      "boxes": [
+        [
+          "computer mouse",
+          [
+            451,
+            617,
+            837,
+            776
+          ]
+        ]
+      ],
+      "seconds": 3.16,
+      "baseline_answer": "You're holding a barbie.",
+      "sha256": "e817146c6ac04e65ae820a6c136cba2f74ce0aeb5af7f272453a8f4df2496b1c"
+    },
+    {
+      "frame": "exact-mask",
+      "state": "detected",
+      "answer": "You're holding a computer mouse.",
+      "boxes": [
+        [
+          "computer mouse",
+          [
+            390,
+            339,
+            583,
+            443
+          ]
+        ]
+      ],
+      "seconds": 2.31
+    },
+    {
+      "frame": "view-123.jpg",
+      "state": "uncertain",
+      "answer": "I see your hand. I can't tell what you're holding yet.",
+      "boxes": [],
+      "seconds": 3.0
+    },
+    {
+      "frame": "view-091.jpg",
+      "state": "uncertain",
+      "answer": "I see your hand. I can't tell what you're holding yet.",
+      "boxes": [],
+      "seconds": 2.32
+    },
+    {
+      "frame": "view-143.jpg",
+      "state": "uncertain",
+      "answer": "I see your hand. I can't tell what you're holding yet.",
+      "boxes": [],
+      "seconds": 1.36
+    },
+    {
+      "frame": "empty-shelf",
+      "state": "no_hand",
+      "answer": "Show your hand and the object together.",
+      "boxes": [],
+      "seconds": 0.45
+    },
+    {
+      "frame": "prev-mouse",
+      "state": "detected",
+      "answer": "You're holding a computer mouse.",
+      "boxes": [
+        [
+          "computer mouse",
+          [
+            759,
+            304,
+            1061,
+            567
+          ]
+        ]
+      ],
+      "seconds": 3.03
+    },
+    {
+      "frame": "held-pen-138",
+      "state": "detected",
+      "answer": "You're holding a pen.",
+      "boxes": [
+        [
+          "pen",
+          [
+            646,
+            380,
+            1140,
+            479
+          ]
+        ]
+      ],
+      "seconds": 2.89
+    },
+    {
+      "frame": "held-pen-122",
+      "state": "detected",
+      "answer": "You're holding a pen.",
+      "boxes": [
+        [
+          "pen",
+          [
+            573,
+            355,
+            1145,
+            572
+          ]
+        ]
+      ],
+      "seconds": 3.81
+    },
+    {
+      "frame": "held-mouse",
+      "state": "detected",
+      "answer": "You're holding a computer mouse.",
+      "boxes": [
+        [
+          "computer mouse",
+          [
+            285,
+            154,
+            411,
+            223
+          ]
+        ]
+      ],
+      "seconds": 2.38
+    },
+    {
+      "frame": "hand-empty",
+      "state": "uncertain",
+      "answer": "I see your hand. I can't tell what you're holding yet.",
+      "boxes": [],
+      "seconds": 1.33
+    },
+    {
+      "frame": "waving",
+      "state": "uncertain",
+      "answer": "I see your hand. I can't tell what you're holding yet.",
+      "boxes": [],
+      "seconds": 1.66
+    },
+    {
+      "frame": "held-screwdriver",
+      "state": "detected",
+      "answer": "You're holding a screwdriver.",
+      "boxes": [
+        [
+          "screwdriver",
+          [
+            98,
+            106,
+            154,
+            189
+          ]
+        ]
+      ],
+      "seconds": 2.18
+    },
+    {
+      "frame": "no-hand",
+      "state": "no_hand",
+      "answer": "Show your hand and the object together.",
+      "boxes": [],
+      "seconds": 0.52
+    }
+  ]
+}

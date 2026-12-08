@@ -1,0 +1,3 @@
+started_utc,dry_run,intent,seen,choice,selector,start_pan_deg,start_tilt_deg,locked,seconds_to_lock,distance_mm,tracking_frames,matched_frames,loss_events,end_reason
+2026-12-06T06:08:30+00:00,1,find something that i can drink from,cup,cup,keywords,90,90,0,,,413,233,2,quit
+2026-12-08T05:54:51+00:00,0,find something i can drink from,cup,cup,keywords,90,90,0,,,131,131,0,quit

@@ -1,0 +1,663 @@
+utc,request,target,answer,location,box_xyxy_px
+2026-12-08T07:44:19+00:00,Where is the computer mouse?,mouse,checking,,
+2026-12-08T07:44:20+00:00,Where is the computer mouse?,mouse,unsure,,
+2026-12-08T07:44:33+00:00,Where is the computer mouse?,mouse,checking,,
+2026-12-08T07:44:34+00:00,Where is the computer mouse?,mouse,detected,lower middle,268 479 647 643
+2026-12-08T07:44:36+00:00,Where is the computer mouse?,mouse,unsure,,
+2026-12-08T07:44:39+00:00,Where is the computer mouse?,mouse,checking,,
+2026-12-08T07:44:39+00:00,Where is the computer mouse?,mouse,unsure,,
+2026-12-08T07:44:46+00:00,Where is the computer mouse?,mouse,checking,,
+2026-12-08T07:44:47+00:00,Where is the computer mouse?,mouse,unsure,,
+2026-12-08T07:47:12+00:00,Where is the doll?,doll,unsure,,
+2026-12-08T07:47:13+00:00,Where is the doll?,doll,checking,,
+2026-12-08T07:47:14+00:00,Where is the doll?,doll,unsure,,
+2026-12-08T07:47:14+00:00,Where is the doll?,doll,not_seen,,
+2026-12-08T07:47:15+00:00,Where is the doll?,doll,unsure,,
+2026-12-08T07:47:17+00:00,Where is the doll?,doll,checking,,
+2026-12-08T07:47:18+00:00,Where is the doll?,doll,unsure,,
+2026-12-08T07:47:21+00:00,Where is the doll?,doll,checking,,
+2026-12-08T07:47:22+00:00,Where is the doll?,doll,unsure,,
+2026-12-08T07:47:22+00:00,Where is the doll?,doll,checking,,
+2026-12-08T07:47:23+00:00,Where is the doll?,doll,unsure,,
+2026-12-08T07:47:26+00:00,Where is the doll?,doll,checking,,
+2026-12-08T07:47:27+00:00,Where is the doll?,doll,detected,center,447 287 603 488
+2026-12-08T07:47:28+00:00,Where is the doll?,doll,unsure,,
+2026-12-08T07:47:29+00:00,Where is the doll?,doll,checking,,
+2026-12-08T07:47:30+00:00,Where is the doll?,doll,detected,center,494 281 650 484
+2026-12-08T07:47:41+00:00,Where is the doll?,doll,unsure,,
+2026-12-08T07:47:43+00:00,Where is the doll?,doll,checking,,
+2026-12-08T07:47:44+00:00,Where is the doll?,doll,unsure,,
+2026-12-08T07:47:44+00:00,Where is the doll?,doll,checking,,
+2026-12-08T07:47:45+00:00,Where is the doll?,doll,unsure,,
+2026-12-08T07:47:45+00:00,Where is the doll?,doll,detected,center,536 278 689 478
+2026-12-08T07:47:47+00:00,Where is the doll?,doll,unsure,,
+2026-12-08T07:47:48+00:00,Where is the doll?,doll,checking,,
+2026-12-08T07:47:48+00:00,Where is the doll?,doll,unsure,,
+2026-12-08T07:47:51+00:00,Where is the doll?,doll,detected,center,535 278 689 480
+2026-12-08T07:47:59+00:00,Where is the doll?,doll,unsure,,
+2026-12-08T07:48:00+00:00,Where is the doll?,doll,checking,,
+2026-12-08T07:48:01+00:00,Where is the doll?,doll,detected,center,535 278 690 481
+2026-12-08T07:48:06+00:00,Where is the doll?,doll,unsure,,
+2026-12-08T07:48:06+00:00,Where is the doll?,doll,checking,,
+2026-12-08T07:48:07+00:00,Where is the doll?,doll,unsure,,
+2026-12-08T07:48:09+00:00,Where is the doll?,doll,detected,center,535 278 690 481
+2026-12-08T07:48:10+00:00,Where is the doll?,doll,unsure,,
+2026-12-08T07:48:10+00:00,Where is the doll?,doll,checking,,
+2026-12-08T07:48:11+00:00,Where is the doll?,doll,unsure,,
+2026-12-08T07:48:12+00:00,Where is the doll?,doll,detected,center,535 278 690 481
+2026-12-08T07:48:13+00:00,Where is the doll?,doll,unsure,,
+2026-12-08T07:48:14+00:00,Where is the doll?,doll,checking,,
+2026-12-08T07:48:15+00:00,Where is the doll?,doll,unsure,,
+2026-12-08T07:48:15+00:00,Where is the doll?,doll,detected,center,535 278 689 480
+2026-12-08T07:48:16+00:00,Where is the doll?,doll,unsure,,
+2026-12-08T07:48:21+00:00,Where is the doll?,doll,detected,center,535 277 693 485
+2026-12-08T07:48:25+00:00,Where is the doll?,doll,unsure,,
+2026-12-08T07:48:25+00:00,Where is the doll?,doll,checking,,
+2026-12-08T07:48:26+00:00,Where is the doll?,doll,unsure,,
+2026-12-08T07:48:58+00:00,Where is the doll?,doll,detected,center,536 277 693 482
+2026-12-08T07:48:58+00:00,Where is the doll?,doll,unsure,,
+2026-12-08T07:49:39+00:00,Where is the doll?,doll,checking,,
+2026-12-08T07:49:40+00:00,Where is the doll?,doll,unsure,,
+2026-12-08T07:49:44+00:00,Where is the doll?,doll,checking,,
+2026-12-08T07:49:45+00:00,Where is the doll?,doll,detected,middle left,113 358 285 566
+2026-12-08T07:49:46+00:00,Where is the doll?,doll,unsure,,
+2026-12-08T07:49:46+00:00,Where is the doll?,doll,checking,,
+2026-12-08T07:49:47+00:00,Where is the doll?,doll,unsure,,
+2026-12-08T07:49:54+00:00,Where is the doll?,doll,checking,,
+2026-12-08T07:49:54+00:00,Where is the doll?,doll,unsure,,
+2026-12-08T07:50:04+00:00,Where is the doll?,doll,checking,,
+2026-12-08T07:50:04+00:00,Where is the doll?,doll,unsure,,
+2026-12-08T07:50:08+00:00,Where is the doll?,doll,checking,,
+2026-12-08T07:50:09+00:00,Where is the doll?,doll,unsure,,
+2026-12-08T07:50:12+00:00,Where is the doll?,doll,checking,,
+2026-12-08T07:50:13+00:00,Where is the doll?,doll,detected,center,529 271 685 474
+2026-12-08T07:50:17+00:00,Where is the doll?,doll,unsure,,
+2026-12-08T07:50:20+00:00,Where is the doll?,doll,detected,center,530 271 686 475
+2026-12-08T07:50:21+00:00,Where is the doll?,doll,unsure,,
+2026-12-08T07:50:22+00:00,Where is the doll?,doll,checking,,
+2026-12-08T07:50:22+00:00,Where is the doll?,doll,unsure,,
+2026-12-08T07:50:53+00:00,Where is the doll?,doll,detected,center,531 271 686 474
+2026-12-08T07:51:01+00:00,Where is the doll?,doll,unsure,,
+2026-12-08T07:51:01+00:00,Where is the doll?,doll,checking,,
+2026-12-08T07:51:03+00:00,Where is the doll?,doll,detected,center,530 270 686 474
+2026-12-08T07:51:05+00:00,Where is the doll?,doll,unsure,,
+2026-12-08T07:51:05+00:00,Where is the doll?,doll,checking,,
+2026-12-08T07:51:06+00:00,Where is the doll?,doll,unsure,,
+2026-12-08T07:51:07+00:00,Where is the doll?,doll,detected,center,531 271 686 474
+2026-12-08T07:51:09+00:00,Where is the doll?,doll,unsure,,
+2026-12-08T07:51:12+00:00,Where is the doll?,doll,detected,center,531 271 686 474
+2026-12-08T07:51:13+00:00,Where is the doll?,doll,unsure,,
+2026-12-08T07:51:14+00:00,Where is the doll?,doll,checking,,
+2026-12-08T07:51:15+00:00,Where is the doll?,doll,detected,center,530 270 685 473
+2026-12-08T07:51:17+00:00,Where is the doll?,doll,unsure,,
+2026-12-08T07:51:18+00:00,Where is the doll?,doll,checking,,
+2026-12-08T07:51:19+00:00,Where is the doll?,doll,detected,center,531 271 686 474
+2026-12-08T07:51:19+00:00,Where is the doll?,doll,unsure,,
+2026-12-08T07:51:20+00:00,Where is the doll?,doll,checking,,
+2026-12-08T07:51:20+00:00,Where is the doll?,doll,unsure,,
+2026-12-08T07:51:23+00:00,Where is the doll?,doll,detected,center,531 271 683 472
+2026-12-08T07:51:24+00:00,Where is the doll?,doll,unsure,,
+2026-12-08T07:51:25+00:00,Where is the doll?,doll,checking,,
+2026-12-08T07:51:25+00:00,Where is the doll?,doll,unsure,,
+2026-12-08T07:51:28+00:00,Where is the doll?,doll,detected,center,531 270 685 472
+2026-12-08T07:51:29+00:00,Where is the doll?,doll,unsure,,
+2026-12-08T07:51:30+00:00,Where is the doll?,doll,checking,,
+2026-12-08T07:51:31+00:00,Where is the doll?,doll,unsure,,
+2026-12-08T07:51:31+00:00,Where is the doll?,doll,detected,center,531 271 683 470
+2026-12-08T07:51:32+00:00,Where is the doll?,doll,unsure,,
+2026-12-08T07:51:33+00:00,Where is the doll?,doll,checking,,
+2026-12-08T07:51:34+00:00,Where is the doll?,doll,unsure,,
+2026-12-08T07:51:37+00:00,Where is the doll?,doll,detected,center,531 270 685 473
+2026-12-08T07:51:38+00:00,Where is the doll?,doll,unsure,,
+2026-12-08T07:51:39+00:00,Where is the doll?,doll,checking,,
+2026-12-08T07:51:40+00:00,Where is the doll?,doll,detected,center,531 270 685 473
+2026-12-08T07:51:43+00:00,Where is the doll?,doll,unsure,,
+2026-12-08T07:52:00+00:00,Where is the doll?,doll,detected,center,531 271 684 471
+2026-12-08T07:52:01+00:00,Where is the doll?,doll,unsure,,
+2026-12-08T07:52:07+00:00,Where is the doll?,doll,detected,center,531 270 684 471
+2026-12-08T07:52:07+00:00,Where is the doll?,doll,unsure,,
+2026-12-08T07:52:11+00:00,Where is the doll?,doll,detected,center,531 271 684 472
+2026-12-08T07:52:12+00:00,Where is the doll?,doll,unsure,,
+2026-12-08T07:52:21+00:00,Where is the doll?,doll,detected,center,531 271 685 474
+2026-12-08T07:52:21+00:00,Where is the doll?,doll,unsure,,
+2026-12-08T07:52:22+00:00,Where is the doll?,doll,checking,,
+2026-12-08T07:52:23+00:00,Where is the doll?,doll,unsure,,
+2026-12-08T07:52:25+00:00,Where is the doll?,doll,detected,center,531 270 684 471
+2026-12-08T07:52:30+00:00,Where is the doll?,doll,unsure,,
+2026-12-08T07:52:31+00:00,Where is the doll?,doll,checking,,
+2026-12-08T07:52:31+00:00,Where is the doll?,doll,unsure,,
+2026-12-08T07:52:33+00:00,Where is the doll?,doll,detected,center,531 270 684 471
+2026-12-08T07:52:34+00:00,Where is the doll?,doll,unsure,,
+2026-12-08T07:52:36+00:00,Where is the doll?,doll,detected,center,531 270 684 470
+2026-12-08T07:52:37+00:00,Where is the doll?,doll,unsure,,
+2026-12-08T07:52:37+00:00,Where is the doll?,doll,checking,,
+2026-12-08T07:52:38+00:00,Where is the doll?,doll,unsure,,
+2026-12-08T07:52:42+00:00,Where is the doll?,doll,detected,center,531 270 684 471
+2026-12-08T07:52:43+00:00,Where is the doll?,doll,unsure,,
+2026-12-08T07:52:47+00:00,Where is the doll?,doll,detected,center,531 270 684 471
+2026-12-08T07:52:48+00:00,Where is the doll?,doll,unsure,,
+2026-12-08T07:52:48+00:00,Where is the doll?,doll,checking,,
+2026-12-08T07:52:49+00:00,Where is the doll?,doll,detected,center,532 270 684 472
+2026-12-08T07:52:50+00:00,Where is the doll?,doll,unsure,,
+2026-12-08T07:52:50+00:00,Where is the doll?,doll,checking,,
+2026-12-08T07:52:51+00:00,Where is the doll?,doll,unsure,,
+2026-12-08T07:52:52+00:00,Where is the doll?,doll,detected,center,531 270 685 472
+2026-12-08T07:52:53+00:00,Where is the doll?,doll,unsure,,
+2026-12-08T07:52:58+00:00,Where is the doll?,doll,detected,center,531 270 685 473
+2026-12-08T07:52:59+00:00,Where is the doll?,doll,unsure,,
+2026-12-08T07:53:00+00:00,Where is the doll?,doll,checking,,
+2026-12-08T07:53:01+00:00,Where is the doll?,doll,unsure,,
+2026-12-08T07:53:03+00:00,Where is the doll?,doll,detected,center,531 270 684 473
+2026-12-08T07:53:04+00:00,Where is the doll?,doll,unsure,,
+2026-12-08T07:53:05+00:00,Where is the doll?,doll,checking,,
+2026-12-08T07:53:05+00:00,Where is the doll?,doll,unsure,,
+2026-12-08T07:53:06+00:00,Where is the doll?,doll,detected,center,531 270 685 472
+2026-12-08T07:53:07+00:00,Where is the doll?,doll,unsure,,
+2026-12-08T07:53:08+00:00,Where is the doll?,doll,checking,,
+2026-12-08T07:53:09+00:00,Where is the doll?,doll,unsure,,
+2026-12-08T07:53:09+00:00,Where is the doll?,doll,detected,center,531 270 685 472
+2026-12-08T07:53:14+00:00,Where is the doll?,doll,unsure,,
+2026-12-08T07:53:15+00:00,Where is the doll?,doll,checking,,
+2026-12-08T07:53:16+00:00,Where is the doll?,doll,unsure,,
+2026-12-08T07:53:22+00:00,Where is the doll?,doll,detected,center,531 270 685 473
+2026-12-08T07:53:24+00:00,Where is the doll?,doll,unsure,,
+2026-12-08T07:53:25+00:00,Where is the doll?,doll,checking,,
+2026-12-08T07:53:26+00:00,Where is the doll?,doll,unsure,,
+2026-12-08T07:53:28+00:00,Where is the doll?,doll,detected,center,531 270 684 472
+2026-12-08T07:53:29+00:00,Where is the doll?,doll,unsure,,
+2026-12-08T07:53:30+00:00,Where is the doll?,doll,checking,,
+2026-12-08T07:53:31+00:00,Where is the doll?,doll,detected,center,531 270 685 472
+2026-12-08T07:53:31+00:00,Where is the doll?,doll,unsure,,
+2026-12-08T07:53:32+00:00,Where is the doll?,doll,checking,,
+2026-12-08T07:53:33+00:00,Where is the doll?,doll,detected,center,531 270 684 471
+2026-12-08T07:53:37+00:00,Where is the doll?,doll,unsure,,
+2026-12-08T07:53:37+00:00,Where is the doll?,doll,checking,,
+2026-12-08T07:53:38+00:00,Where is the doll?,doll,detected,center,531 270 685 473
+2026-12-08T07:53:39+00:00,Where is the doll?,doll,unsure,,
+2026-12-08T07:53:40+00:00,Where is the doll?,doll,checking,,
+2026-12-08T07:53:41+00:00,Where is the doll?,doll,unsure,,
+2026-12-08T07:53:42+00:00,Where is the doll?,doll,detected,center,531 270 685 473
+2026-12-08T07:53:43+00:00,Where is the doll?,doll,unsure,,
+2026-12-08T07:53:44+00:00,Where is the doll?,doll,checking,,
+2026-12-08T07:53:44+00:00,Where is the doll?,doll,unsure,,
+2026-12-08T07:53:45+00:00,Where is the doll?,doll,detected,center,531 270 685 473
+2026-12-08T07:53:49+00:00,Where is the doll?,doll,unsure,,
+2026-12-08T07:53:50+00:00,Where is the doll?,doll,checking,,
+2026-12-08T07:53:51+00:00,Where is the doll?,doll,unsure,,
+2026-12-08T07:53:54+00:00,Where is the doll?,doll,detected,center,532 270 685 471
+2026-12-08T07:53:56+00:00,Where is the doll?,doll,unsure,,
+2026-12-08T07:53:57+00:00,Where is the doll?,doll,checking,,
+2026-12-08T07:53:58+00:00,Where is the doll?,doll,detected,center,532 270 686 473
+2026-12-08T07:53:58+00:00,Where is the doll?,doll,unsure,,
+2026-12-08T07:54:01+00:00,Where is the doll?,doll,detected,center,532 270 685 472
+2026-12-08T07:54:08+00:00,Where is the doll?,doll,unsure,,
+2026-12-08T07:54:08+00:00,Where is the doll?,doll,checking,,
+2026-12-08T07:54:09+00:00,Where is the doll?,doll,unsure,,
+2026-12-08T07:54:12+00:00,Where is the doll?,doll,detected,center,532 270 687 474
+2026-12-08T07:54:12+00:00,Where is the doll?,doll,unsure,,
+2026-12-08T07:54:13+00:00,Where is the doll?,doll,checking,,
+2026-12-08T07:54:14+00:00,Where is the doll?,doll,detected,center,532 270 685 470
+2026-12-08T07:54:16+00:00,Where is the doll?,doll,unsure,,
+2026-12-08T07:54:17+00:00,Where is the doll?,doll,checking,,
+2026-12-08T07:54:17+00:00,Where is the doll?,doll,unsure,,
+2026-12-08T07:54:27+00:00,Where is the doll?,doll,detected,center,532 270 687 474
+2026-12-08T07:54:27+00:00,Where is the doll?,doll,unsure,,
+2026-12-08T07:54:28+00:00,Where is the doll?,doll,checking,,
+2026-12-08T07:54:29+00:00,Where is the doll?,doll,detected,center,532 270 688 474
+2026-12-08T07:54:29+00:00,Where is the doll?,doll,unsure,,
+2026-12-08T07:54:30+00:00,Where is the doll?,doll,checking,,
+2026-12-08T07:54:30+00:00,Where is the doll?,doll,unsure,,
+2026-12-08T07:54:32+00:00,Where is the doll?,doll,detected,center,532 270 687 472
+2026-12-08T07:54:35+00:00,Where is the doll?,doll,unsure,,
+2026-12-08T07:54:36+00:00,Where is the doll?,doll,checking,,
+2026-12-08T07:54:37+00:00,Where is the doll?,doll,unsure,,
+2026-12-08T07:54:40+00:00,Where is the doll?,doll,detected,center,531 270 688 475
+2026-12-08T07:54:41+00:00,Where is the doll?,doll,unsure,,
+2026-12-08T07:54:42+00:00,Where is the doll?,doll,checking,,
+2026-12-08T07:54:42+00:00,Where is the doll?,doll,unsure,,
+2026-12-08T07:54:45+00:00,Where is the doll?,doll,detected,center,533 270 688 473
+2026-12-08T07:54:46+00:00,Where is the doll?,doll,unsure,,
+2026-12-08T07:54:46+00:00,Where is the doll?,doll,checking,,
+2026-12-08T07:54:47+00:00,Where is the doll?,doll,unsure,,
+2026-12-08T07:54:49+00:00,Where is the doll?,doll,detected,center,532 269 688 473
+2026-12-08T07:54:52+00:00,Where is the doll?,doll,unsure,,
+2026-12-08T07:54:52+00:00,Where is the doll?,doll,checking,,
+2026-12-08T07:54:53+00:00,Where is the doll?,doll,detected,center,532 269 689 475
+2026-12-08T07:54:55+00:00,Where is the doll?,doll,unsure,,
+2026-12-08T07:54:56+00:00,Where is the doll?,doll,checking,,
+2026-12-08T07:54:57+00:00,Where is the doll?,doll,detected,center,533 270 687 474
+2026-12-08T07:54:59+00:00,Where is the doll?,doll,unsure,,
+2026-12-08T07:55:00+00:00,Where is the doll?,doll,checking,,
+2026-12-08T07:55:00+00:00,Where is the doll?,doll,unsure,,
+2026-12-08T07:55:02+00:00,Where is the doll?,doll,detected,center,532 270 688 474
+2026-12-08T07:55:02+00:00,Where is the doll?,doll,unsure,,
+2026-12-08T07:55:03+00:00,Where is the doll?,doll,checking,,
+2026-12-08T07:55:04+00:00,Where is the doll?,doll,unsure,,
+2026-12-08T07:55:05+00:00,Where is the doll?,doll,detected,center,532 270 688 474
+2026-12-08T07:55:07+00:00,Where is the doll?,doll,unsure,,
+2026-12-08T07:55:11+00:00,Where is the doll?,doll,detected,center,532 270 687 473
+2026-12-08T07:55:13+00:00,Where is the doll?,doll,unsure,,
+2026-12-08T07:55:15+00:00,Where is the doll?,doll,checking,,
+2026-12-08T07:55:15+00:00,Where is the doll?,doll,unsure,,
+2026-12-08T07:55:26+00:00,Where is the doll?,doll,detected,center,532 270 689 474
+2026-12-08T07:55:28+00:00,Where is the doll?,doll,unsure,,
+2026-12-08T07:55:29+00:00,Where is the doll?,doll,checking,,
+2026-12-08T07:55:30+00:00,Where is the doll?,doll,unsure,,
+2026-12-08T07:55:36+00:00,Where is the doll?,doll,detected,center,531 270 687 473
+2026-12-08T07:55:38+00:00,Where is the doll?,doll,unsure,,
+2026-12-08T07:55:38+00:00,Where is the doll?,doll,checking,,
+2026-12-08T07:55:39+00:00,Where is the doll?,doll,unsure,,
+2026-12-08T07:55:43+00:00,Where is the doll?,doll,detected,center,533 269 689 473
+2026-12-08T07:55:44+00:00,Where is the doll?,doll,unsure,,
+2026-12-08T07:55:45+00:00,Where is the doll?,doll,checking,,
+2026-12-08T07:55:45+00:00,Where is the doll?,doll,unsure,,
+2026-12-08T07:55:46+00:00,Where is the doll?,doll,detected,center,533 269 690 474
+2026-12-08T07:55:50+00:00,Where is the doll?,doll,unsure,,
+2026-12-08T07:55:51+00:00,Where is the doll?,doll,checking,,
+2026-12-08T07:55:51+00:00,Where is the doll?,doll,unsure,,
+2026-12-08T07:55:52+00:00,Where is the doll?,doll,detected,center,533 269 689 473
+2026-12-08T07:55:55+00:00,Where is the doll?,doll,unsure,,
+2026-12-08T07:55:55+00:00,Where is the doll?,doll,checking,,
+2026-12-08T07:55:56+00:00,Where is the doll?,doll,unsure,,
+2026-12-08T07:55:58+00:00,Where is the doll?,doll,detected,center,533 269 689 473
+2026-12-08T07:56:01+00:00,Where is the doll?,doll,unsure,,
+2026-12-08T07:56:01+00:00,Where is the doll?,doll,checking,,
+2026-12-08T07:56:02+00:00,Where is the doll?,doll,unsure,,
+2026-12-08T07:56:07+00:00,Where is the doll?,doll,detected,center,533 269 687 472
+2026-12-08T07:56:08+00:00,Where is the doll?,doll,unsure,,
+2026-12-08T07:56:09+00:00,Where is the doll?,doll,checking,,
+2026-12-08T07:56:09+00:00,Where is the doll?,doll,unsure,,
+2026-12-08T07:56:10+00:00,Where is the doll?,doll,detected,center,532 269 688 475
+2026-12-08T07:56:14+00:00,Where is the doll?,doll,unsure,,
+2026-12-08T07:56:15+00:00,Where is the doll?,doll,checking,,
+2026-12-08T07:56:16+00:00,Where is the doll?,doll,unsure,,
+2026-12-08T07:56:18+00:00,Where is the doll?,doll,detected,center,533 269 688 473
+2026-12-08T07:56:19+00:00,Where is the doll?,doll,unsure,,
+2026-12-08T07:56:20+00:00,Where is the doll?,doll,checking,,
+2026-12-08T07:56:21+00:00,Where is the doll?,doll,unsure,,
+2026-12-08T07:56:22+00:00,Where is the doll?,doll,detected,center,533 269 688 474
+2026-12-08T07:56:24+00:00,Where is the doll?,doll,unsure,,
+2026-12-08T07:56:25+00:00,Where is the doll?,doll,checking,,
+2026-12-08T07:56:25+00:00,Where is the doll?,doll,unsure,,
+2026-12-08T07:56:36+00:00,Where is the doll?,doll,detected,center,532 269 688 474
+2026-12-08T07:56:38+00:00,Where is the doll?,doll,unsure,,
+2026-12-08T07:56:42+00:00,Where is the doll?,doll,detected,center,533 269 688 473
+2026-12-08T07:56:43+00:00,Where is the doll?,doll,unsure,,
+2026-12-08T07:56:43+00:00,Where is the doll?,doll,checking,,
+2026-12-08T07:56:44+00:00,Where is the doll?,doll,unsure,,
+2026-12-08T07:56:45+00:00,Where is the doll?,doll,detected,center,533 270 689 476
+2026-12-08T07:56:46+00:00,Where is the doll?,doll,unsure,,
+2026-12-08T07:56:47+00:00,Where is the doll?,doll,checking,,
+2026-12-08T07:56:47+00:00,Where is the doll?,doll,unsure,,
+2026-12-08T07:56:52+00:00,Where is the doll?,doll,detected,center,533 270 689 474
+2026-12-08T07:56:55+00:00,Where is the doll?,doll,unsure,,
+2026-12-08T07:56:55+00:00,Where is the doll?,doll,checking,,
+2026-12-08T07:56:56+00:00,Where is the doll?,doll,unsure,,
+2026-12-08T07:56:58+00:00,Where is the doll?,doll,detected,center,533 270 688 473
+2026-12-08T07:57:02+00:00,Where is the doll?,doll,unsure,,
+2026-12-08T07:57:02+00:00,Where is the doll?,doll,checking,,
+2026-12-08T07:57:03+00:00,Where is the doll?,doll,unsure,,
+2026-12-08T07:57:15+00:00,Where is the doll?,doll,detected,center,533 270 688 473
+2026-12-08T07:57:15+00:00,Where is the doll?,doll,unsure,,
+2026-12-08T07:57:16+00:00,Where is the doll?,doll,checking,,
+2026-12-08T07:57:17+00:00,Where is the doll?,doll,unsure,,
+2026-12-08T07:57:19+00:00,Where is the doll?,doll,detected,center,533 270 688 473
+2026-12-08T07:57:19+00:00,Where is the doll?,doll,unsure,,
+2026-12-08T07:57:20+00:00,Where is the doll?,doll,checking,,
+2026-12-08T07:57:20+00:00,Where is the doll?,doll,unsure,,
+2026-12-08T07:57:30+00:00,Where is the doll?,doll,detected,center,533 270 687 472
+2026-12-08T07:57:31+00:00,Where is the doll?,doll,unsure,,
+2026-12-08T07:57:34+00:00,Where is the doll?,doll,detected,center,532 269 688 473
+2026-12-08T07:57:35+00:00,Where is the doll?,doll,unsure,,
+2026-12-08T07:57:35+00:00,Where is the doll?,doll,checking,,
+2026-12-08T07:57:36+00:00,Where is the doll?,doll,unsure,,
+2026-12-08T07:57:39+00:00,Where is the doll?,doll,detected,center,533 269 689 474
+2026-12-08T07:57:39+00:00,Where is the doll?,doll,unsure,,
+2026-12-08T07:57:40+00:00,Where is the doll?,doll,checking,,
+2026-12-08T07:57:41+00:00,Where is the doll?,doll,detected,center,534 269 690 473
+2026-12-08T07:57:41+00:00,Where is the doll?,doll,unsure,,
+2026-12-08T07:57:42+00:00,Where is the doll?,doll,checking,,
+2026-12-08T07:57:43+00:00,Where is the doll?,doll,unsure,,
+2026-12-08T07:57:46+00:00,Where is the doll?,doll,detected,center,534 269 689 473
+2026-12-08T07:57:48+00:00,Where is the doll?,doll,unsure,,
+2026-12-08T07:57:48+00:00,Where is the doll?,doll,checking,,
+2026-12-08T07:57:49+00:00,Where is the doll?,doll,unsure,,
+2026-12-08T07:57:50+00:00,Where is the doll?,doll,detected,center,534 269 691 475
+2026-12-08T07:57:51+00:00,Where is the doll?,doll,unsure,,
+2026-12-08T07:57:51+00:00,Where is the doll?,doll,checking,,
+2026-12-08T07:57:52+00:00,Where is the doll?,doll,unsure,,
+2026-12-08T07:57:54+00:00,Where is the doll?,doll,detected,center,534 269 690 474
+2026-12-08T07:57:55+00:00,Where is the doll?,doll,unsure,,
+2026-12-08T07:57:55+00:00,Where is the doll?,doll,checking,,
+2026-12-08T07:57:56+00:00,Where is the doll?,doll,detected,center,534 269 690 475
+2026-12-08T07:57:57+00:00,Where is the doll?,doll,unsure,,
+2026-12-08T07:57:58+00:00,Where is the doll?,doll,checking,,
+2026-12-08T07:57:58+00:00,Where is the doll?,doll,unsure,,
+2026-12-08T07:58:02+00:00,Where is the doll?,doll,detected,center,534 269 690 474
+2026-12-08T07:58:03+00:00,Where is the doll?,doll,unsure,,
+2026-12-08T07:58:04+00:00,Where is the doll?,doll,checking,,
+2026-12-08T07:58:04+00:00,Where is the doll?,doll,unsure,,
+2026-12-08T07:58:07+00:00,Where is the doll?,doll,detected,center,534 269 691 475
+2026-12-08T07:58:08+00:00,Where is the doll?,doll,unsure,,
+2026-12-08T07:58:08+00:00,Where is the doll?,doll,checking,,
+2026-12-08T07:58:09+00:00,Where is the doll?,doll,unsure,,
+2026-12-08T07:58:21+00:00,Where is the doll?,doll,detected,center,533 269 688 473
+2026-12-08T07:58:22+00:00,Where is the doll?,doll,unsure,,
+2026-12-08T07:58:23+00:00,Where is the doll?,doll,checking,,
+2026-12-08T07:58:24+00:00,Where is the doll?,doll,unsure,,
+2026-12-08T07:58:28+00:00,Where is the doll?,doll,detected,center,533 269 689 474
+2026-12-08T07:58:28+00:00,Where is the doll?,doll,unsure,,
+2026-12-08T07:58:29+00:00,Where is the doll?,doll,checking,,
+2026-12-08T07:58:29+00:00,Where is the doll?,doll,unsure,,
+2026-12-08T07:58:34+00:00,Where is the doll?,doll,detected,center,534 270 688 472
+2026-12-08T07:58:34+00:00,Where is the doll?,doll,unsure,,
+2026-12-08T07:58:35+00:00,Where is the doll?,doll,checking,,
+2026-12-08T07:58:35+00:00,Where is the doll?,doll,unsure,,
+2026-12-08T07:58:37+00:00,Where is the doll?,doll,detected,center,536 269 692 475
+2026-12-08T07:58:47+00:00,Where is the doll?,doll,unsure,,
+2026-12-08T07:58:48+00:00,Where is the doll?,doll,checking,,
+2026-12-08T07:58:49+00:00,Where is the doll?,doll,unsure,,
+2026-12-08T07:58:50+00:00,Where is the doll?,doll,detected,center,536 269 692 476
+2026-12-08T07:58:56+00:00,Where is the doll?,doll,unsure,,
+2026-12-08T07:58:57+00:00,Where is the doll?,doll,checking,,
+2026-12-08T07:58:58+00:00,Where is the doll?,doll,unsure,,
+2026-12-08T07:58:59+00:00,Where is the doll?,doll,detected,center,536 269 692 475
+2026-12-08T07:59:04+00:00,Where is the doll?,doll,unsure,,
+2026-12-08T07:59:05+00:00,Where is the doll?,doll,checking,,
+2026-12-08T07:59:05+00:00,Where is the doll?,doll,unsure,,
+2026-12-08T07:59:06+00:00,Where is the doll?,doll,detected,center,537 269 692 475
+2026-12-08T07:59:16+00:00,Where is the doll?,doll,unsure,,
+2026-12-08T07:59:17+00:00,Where is the doll?,doll,checking,,
+2026-12-08T07:59:18+00:00,Where is the doll?,doll,unsure,,
+2026-12-08T07:59:19+00:00,Where is the doll?,doll,detected,center,536 269 692 475
+2026-12-08T07:59:20+00:00,Where is the doll?,doll,unsure,,
+2026-12-08T07:59:20+00:00,Where is the doll?,doll,checking,,
+2026-12-08T07:59:21+00:00,Where is the doll?,doll,detected,center,536 269 692 475
+2026-12-08T07:59:23+00:00,Where is the doll?,doll,unsure,,
+2026-12-08T07:59:24+00:00,Where is the doll?,doll,checking,,
+2026-12-08T07:59:25+00:00,Where is the doll?,doll,unsure,,
+2026-12-08T07:59:26+00:00,Where is the doll?,doll,detected,center,536 269 692 475
+2026-12-08T07:59:30+00:00,Where is the doll?,doll,unsure,,
+2026-12-08T07:59:31+00:00,Where is the doll?,doll,checking,,
+2026-12-08T07:59:32+00:00,Where is the doll?,doll,detected,center,536 269 692 475
+2026-12-08T07:59:36+00:00,Where is the doll?,doll,unsure,,
+2026-12-08T07:59:37+00:00,Where is the doll?,doll,checking,,
+2026-12-08T07:59:38+00:00,Where is the doll?,doll,detected,center,536 269 691 474
+2026-12-08T07:59:38+00:00,Where is the doll?,doll,unsure,,
+2026-12-08T07:59:39+00:00,Where is the doll?,doll,checking,,
+2026-12-08T07:59:39+00:00,Where is the doll?,doll,unsure,,
+2026-12-08T07:59:43+00:00,Where is the doll?,doll,detected,center,537 269 692 475
+2026-12-08T07:59:45+00:00,Where is the doll?,doll,unsure,,
+2026-12-08T07:59:45+00:00,Where is the doll?,doll,checking,,
+2026-12-08T07:59:47+00:00,Where is the doll?,doll,unsure,,
+2026-12-08T07:59:48+00:00,Where is the doll?,doll,detected,center,536 269 691 474
+2026-12-08T07:59:49+00:00,Where is the doll?,doll,unsure,,
+2026-12-08T07:59:49+00:00,Where is the doll?,doll,checking,,
+2026-12-08T07:59:50+00:00,Where is the doll?,doll,unsure,,
+2026-12-08T07:59:53+00:00,Where is the doll?,doll,detected,center,536 269 693 476
+2026-12-08T07:59:53+00:00,Where is the doll?,doll,unsure,,
+2026-12-08T07:59:54+00:00,Where is the doll?,doll,checking,,
+2026-12-08T07:59:54+00:00,Where is the doll?,doll,unsure,,
+2026-12-08T07:59:56+00:00,Where is the doll?,doll,detected,center,537 269 691 473
+2026-12-08T07:59:57+00:00,Where is the doll?,doll,unsure,,
+2026-12-08T07:59:57+00:00,Where is the doll?,doll,checking,,
+2026-12-08T07:59:58+00:00,Where is the doll?,doll,detected,center,536 269 693 476
+2026-12-08T07:59:59+00:00,Where is the doll?,doll,unsure,,
+2026-12-08T07:59:59+00:00,Where is the doll?,doll,checking,,
+2026-12-08T08:00:00+00:00,Where is the doll?,doll,detected,center,536 269 692 475
+2026-12-08T08:00:01+00:00,Where is the doll?,doll,unsure,,
+2026-12-08T08:00:02+00:00,Where is the doll?,doll,checking,,
+2026-12-08T08:00:02+00:00,Where is the doll?,doll,unsure,,
+2026-12-08T08:00:08+00:00,Where is the doll?,doll,detected,center,536 269 692 475
+2026-12-08T08:00:09+00:00,Where is the doll?,doll,unsure,,
+2026-12-08T08:00:09+00:00,Where is the doll?,doll,checking,,
+2026-12-08T08:00:10+00:00,Where is the doll?,doll,unsure,,
+2026-12-08T08:00:13+00:00,Where is the doll?,doll,detected,center,537 269 691 474
+2026-12-08T08:00:15+00:00,Where is the doll?,doll,unsure,,
+2026-12-08T08:00:16+00:00,Where is the doll?,doll,checking,,
+2026-12-08T08:00:16+00:00,Where is the doll?,doll,unsure,,
+2026-12-08T08:00:17+00:00,Where is the doll?,doll,detected,center,538 269 695 476
+2026-12-08T08:00:24+00:00,Where is the doll?,doll,unsure,,
+2026-12-08T08:00:24+00:00,Where is the doll?,doll,checking,,
+2026-12-08T08:00:25+00:00,Where is the doll?,doll,unsure,,
+2026-12-08T08:00:27+00:00,Where is the doll?,doll,detected,center,538 269 695 476
+2026-12-08T08:00:35+00:00,Where is the doll?,doll,unsure,,
+2026-12-08T08:00:38+00:00,Where is the doll?,doll,detected,center,538 269 694 476
+2026-12-08T08:00:41+00:00,Where is the doll?,doll,unsure,,
+2026-12-08T08:00:42+00:00,Where is the doll?,doll,checking,,
+2026-12-08T08:00:43+00:00,Where is the doll?,doll,detected,center,538 269 695 476
+2026-12-08T08:00:44+00:00,Where is the doll?,doll,unsure,,
+2026-12-08T08:00:45+00:00,Where is the doll?,doll,checking,,
+2026-12-08T08:00:46+00:00,Where is the doll?,doll,detected,center,538 269 695 477
+2026-12-08T08:00:54+00:00,Where is the doll?,doll,unsure,,
+2026-12-08T08:00:55+00:00,Where is the doll?,doll,checking,,
+2026-12-08T08:00:56+00:00,Where is the doll?,doll,detected,center,537 269 695 476
+2026-12-08T08:01:01+00:00,Where is the doll?,doll,unsure,,
+2026-12-08T08:01:01+00:00,Where is the doll?,doll,checking,,
+2026-12-08T08:01:02+00:00,Where is the doll?,doll,unsure,,
+2026-12-08T08:01:04+00:00,Where is the doll?,doll,detected,center,538 269 696 477
+2026-12-08T08:01:05+00:00,Where is the doll?,doll,unsure,,
+2026-12-08T08:01:06+00:00,Where is the doll?,doll,checking,,
+2026-12-08T08:01:07+00:00,Where is the doll?,doll,detected,center,538 269 694 476
+2026-12-08T08:01:19+00:00,Where is the doll?,doll,unsure,,
+2026-12-08T08:01:20+00:00,Where is the doll?,doll,checking,,
+2026-12-08T08:01:20+00:00,Where is the doll?,doll,unsure,,
+2026-12-08T08:01:22+00:00,Where is the doll?,doll,detected,center,538 269 696 477
+2026-12-08T08:01:28+00:00,Where is the doll?,doll,unsure,,
+2026-12-08T08:01:28+00:00,Where is the doll?,doll,checking,,
+2026-12-08T08:01:29+00:00,Where is the doll?,doll,detected,center,538 269 696 477
+2026-12-08T08:01:40+00:00,Where is the doll?,doll,unsure,,
+2026-12-08T08:01:40+00:00,Where is the doll?,doll,checking,,
+2026-12-08T08:01:41+00:00,Where is the doll?,doll,unsure,,
+2026-12-08T08:01:43+00:00,Where is the doll?,doll,detected,center,538 269 695 476
+2026-12-08T08:01:48+00:00,Where is the doll?,doll,unsure,,
+2026-12-08T08:01:48+00:00,Where is the doll?,doll,checking,,
+2026-12-08T08:01:49+00:00,Where is the doll?,doll,detected,center,538 269 696 476
+2026-12-08T08:02:00+00:00,Where is the doll?,doll,unsure,,
+2026-12-08T08:02:00+00:00,Where is the doll?,doll,checking,,
+2026-12-08T08:02:01+00:00,Where is the doll?,doll,detected,center,538 269 696 477
+2026-12-08T08:02:07+00:00,Where is the doll?,doll,unsure,,
+2026-12-08T08:02:08+00:00,Where is the doll?,doll,checking,,
+2026-12-08T08:02:09+00:00,Where is the doll?,doll,unsure,,
+2026-12-08T08:02:11+00:00,Where is the doll?,doll,detected,center,538 269 695 476
+2026-12-08T08:02:21+00:00,Where is the doll?,doll,unsure,,
+2026-12-08T08:02:23+00:00,Where is the doll?,doll,detected,center,538 269 695 476
+2026-12-08T08:02:26+00:00,Where is the doll?,doll,unsure,,
+2026-12-08T08:02:26+00:00,Where is the doll?,doll,checking,,
+2026-12-08T08:02:27+00:00,Where is the doll?,doll,unsure,,
+2026-12-08T08:02:28+00:00,Where is the doll?,doll,detected,center,537 269 695 477
+2026-12-08T08:02:31+00:00,Where is the doll?,doll,unsure,,
+2026-12-08T08:02:31+00:00,Where is the doll?,doll,checking,,
+2026-12-08T08:02:32+00:00,Where is the doll?,doll,detected,center,538 269 695 476
+2026-12-08T08:02:34+00:00,Where is the doll?,doll,unsure,,
+2026-12-08T08:02:35+00:00,Where is the doll?,doll,checking,,
+2026-12-08T08:02:36+00:00,Where is the doll?,doll,detected,center,538 269 696 477
+2026-12-08T08:02:38+00:00,Where is the doll?,doll,unsure,,
+2026-12-08T08:02:38+00:00,Where is the doll?,doll,checking,,
+2026-12-08T08:02:39+00:00,Where is the doll?,doll,unsure,,
+2026-12-08T08:02:41+00:00,Where is the doll?,doll,detected,center,538 269 695 477
+2026-12-08T08:02:42+00:00,Where is the doll?,doll,unsure,,
+2026-12-08T08:02:43+00:00,Where is the doll?,doll,checking,,
+2026-12-08T08:02:44+00:00,Where is the doll?,doll,detected,center,537 269 695 477
+2026-12-08T08:02:48+00:00,Where is the doll?,doll,unsure,,
+2026-12-08T08:02:49+00:00,Where is the doll?,doll,checking,,
+2026-12-08T08:02:50+00:00,Where is the doll?,doll,detected,center,538 269 695 476
+2026-12-08T08:03:02+00:00,Is there a pencil?,pencil,checking,,
+2026-12-08T08:03:02+00:00,Is there a pencil?,pencil,unsure,,
+2026-12-08T08:03:11+00:00,Is there a pencil?,pencil,checking,,
+2026-12-08T08:03:12+00:00,Is there a pencil?,pencil,unsure,,
+2026-12-08T08:03:12+00:00,Is there a pencil?,pencil,not_seen,,
+2026-12-08T08:03:14+00:00,Is there a pencil?,pencil,checking,,
+2026-12-08T08:03:15+00:00,Is there a pencil?,pencil,unsure,,
+2026-12-08T08:03:25+00:00,Where is the pencil case?,pencil case,unsure,,
+2026-12-08T08:03:26+00:00,Where is the pencil case?,pencil case,checking,,
+2026-12-08T08:03:26+00:00,Where is the pencil case?,pencil case,unsure,,
+2026-12-08T08:03:30+00:00,Where is the pencil case?,pencil case,checking,,
+2026-12-08T08:03:31+00:00,Where is the pencil case?,pencil case,detected,lower middle,394 367 1109 616
+2026-12-08T08:03:33+00:00,Where is the pencil case?,pencil case,detected,center,382 340 1081 616
+2026-12-08T08:03:34+00:00,Where is the pencil case?,pencil case,detected,lower middle,329 372 1034 620
+2026-12-08T08:03:36+00:00,Where is the pencil case?,pencil case,unsure,,
+2026-12-08T08:03:36+00:00,Where is the pencil case?,pencil case,checking,,
+2026-12-08T08:03:37+00:00,Where is the pencil case?,pencil case,detected,lower middle,315 369 1018 619
+2026-12-08T08:03:38+00:00,Where is the pencil case?,pencil case,unsure,,
+2026-12-08T08:03:38+00:00,Where is the pencil case?,pencil case,checking,,
+2026-12-08T08:03:39+00:00,Where is the pencil case?,pencil case,detected,lower middle,315 377 1018 619
+2026-12-08T08:03:40+00:00,Where is the pencil case?,pencil case,unsure,,
+2026-12-08T08:03:43+00:00,Where is the pencil case?,pencil case,detected,lower middle,315 373 1018 620
+2026-12-08T08:03:44+00:00,Where is the pencil case?,pencil case,unsure,,
+2026-12-08T08:03:44+00:00,Where is the pencil case?,pencil case,checking,,
+2026-12-08T08:03:45+00:00,Where is the pencil case?,pencil case,detected,lower middle,172 402 844 626
+2026-12-08T08:03:47+00:00,Where is the pencil case?,pencil case,unsure,,
+2026-12-08T08:03:48+00:00,Where is the pencil case?,pencil case,checking,,
+2026-12-08T08:03:49+00:00,Where is the pencil case?,pencil case,unsure,,
+2026-12-08T08:03:52+00:00,Where is the pencil case?,pencil case,checking,,
+2026-12-08T08:03:53+00:00,Where is the pencil case?,pencil case,unsure,,
+2026-12-08T08:03:56+00:00,Where is the pencil case?,pencil case,checking,,
+2026-12-08T08:03:57+00:00,Where is the pencil case?,pencil case,detected,lower middle,177 384 856 593
+2026-12-08T08:03:59+00:00,Where is the pencil case?,pencil case,unsure,,
+2026-12-08T08:04:00+00:00,Where is the pencil case?,pencil case,checking,,
+2026-12-08T08:04:01+00:00,Where is the pencil case?,pencil case,unsure,,
+2026-12-08T08:04:05+00:00,Where is the pencil case?,pencil case,detected,lower middle,255 375 934 586
+2026-12-08T08:04:06+00:00,Where is the pencil case?,pencil case,unsure,,
+2026-12-08T08:04:06+00:00,Where is the pencil case?,pencil case,checking,,
+2026-12-08T08:04:07+00:00,Where is the pencil case?,pencil case,unsure,,
+2026-12-08T08:04:10+00:00,Where is the computer mouse?,mouse,unsure,,
+2026-12-08T08:04:13+00:00,Where is the computer mouse?,mouse,checking,,
+2026-12-08T08:04:14+00:00,Where is the computer mouse?,mouse,unsure,,
+2026-12-08T08:04:18+00:00,Where is the computer mouse?,mouse,checking,,
+2026-12-08T08:04:19+00:00,Where is the computer mouse?,mouse,unsure,,
+2026-12-08T08:04:22+00:00,Where is the computer mouse?,mouse,checking,,
+2026-12-08T08:04:23+00:00,Where is the computer mouse?,mouse,unsure,,
+2026-12-08T08:04:27+00:00,Where is the computer mouse?,mouse,checking,,
+2026-12-08T08:04:27+00:00,Where is the computer mouse?,mouse,unsure,,
+2026-12-08T08:04:52+00:00,Is there a doll?,doll,checking,,
+2026-12-08T08:04:53+00:00,Is there a doll?,doll,detected,center,573 267 728 465
+2026-12-08T08:04:58+00:00,Where is the pen?,pen,checking,,
+2026-12-08T08:04:59+00:00,Where is the pen?,pen,detected,lower right,512 601 1226 672
+2026-12-08T08:05:01+00:00,Where is the pen?,pen,unsure,,
+2026-12-08T08:05:01+00:00,Where is the pen?,pen,checking,,
+2026-12-08T08:05:03+00:00,Where is the pen?,pen,detected,lower right,512 602 1226 672
+2026-12-08T08:05:03+00:00,Where is the pen?,pen,detected,lower middle,395 603 1085 676
+2026-12-08T08:05:14+00:00,Where is the computer mouse?,mouse,unsure,,
+2026-12-08T08:05:18+00:00,Where is the computer mouse?,mouse,checking,,
+2026-12-08T08:05:19+00:00,Where is the computer mouse?,mouse,unsure,,
+2026-12-08T08:05:28+00:00,Where is the computer mouse?,mouse,checking,,
+2026-12-08T08:05:28+00:00,Where is the computer mouse?,mouse,unsure,,
+2026-12-08T08:05:37+00:00,Where is the computer mouse?,mouse,checking,,
+2026-12-08T08:05:38+00:00,Where is the computer mouse?,mouse,unsure,,
+2026-12-08T08:05:38+00:00,Where is the computer mouse?,mouse,not_seen,,
+2026-12-08T08:05:39+00:00,Where is the computer mouse?,mouse,unsure,,
+2026-12-08T08:05:39+00:00,Where is the computer mouse?,mouse,checking,,
+2026-12-08T08:05:40+00:00,Where is the computer mouse?,mouse,not_seen,,
+2026-12-08T08:05:41+00:00,Where is the computer mouse?,mouse,unsure,,
+2026-12-08T08:05:58+00:00,Where is the computer mouse?,mouse,not_seen,,
+2026-12-08T08:06:01+00:00,Where is the computer mouse?,mouse,unsure,,
+2026-12-08T08:06:02+00:00,Where is the computer mouse?,mouse,checking,,
+2026-12-08T08:06:02+00:00,Where is the computer mouse?,mouse,unsure,,
+2026-12-08T08:06:04+00:00,Where is the computer mouse?,mouse,not_seen,,
+2026-12-08T08:06:04+00:00,Where is the computer mouse?,mouse,unsure,,
+2026-12-08T08:06:05+00:00,Where is the computer mouse?,mouse,checking,,
+2026-12-08T08:06:06+00:00,Where is the computer mouse?,mouse,unsure,,
+2026-12-08T08:06:06+00:00,Where is the computer mouse?,mouse,not_seen,,
+2026-12-08T08:06:08+00:00,Where is the computer mouse?,mouse,unsure,,
+2026-12-08T08:06:11+00:00,Where is the computer mouse?,mouse,not_seen,,
+2026-12-08T08:06:14+00:00,Where is the computer mouse?,mouse,unsure,,
+2026-12-08T08:06:14+00:00,Where is the computer mouse?,mouse,checking,,
+2026-12-08T08:06:16+00:00,Is there a doll?,doll,checking,,
+2026-12-08T08:06:17+00:00,Is there a doll?,doll,detected,middle left,1 350 49 547
+2026-12-08T08:06:31+00:00,Is there a doll?,doll,unsure,,
+2026-12-08T08:06:32+00:00,Is there a doll?,doll,checking,,
+2026-12-08T08:06:33+00:00,Is there a doll?,doll,detected,middle left,267 296 430 497
+2026-12-08T08:06:36+00:00,Is there a doll?,doll,detected,center,384 283 542 483
+2026-12-08T08:06:57+00:00,Where is the pencil case?,pencil case,checking,,
+2026-12-08T08:06:58+00:00,Where is the pencil case?,pencil case,detected,middle right,807 335 1276 569
+2026-12-08T08:07:08+00:00,Where is the pencil case?,pencil case,unsure,,
+2026-12-08T08:07:09+00:00,Where is the pencil case?,pencil case,checking,,
+2026-12-08T08:07:10+00:00,Where is the pencil case?,pencil case,unsure,,
+2026-12-08T08:07:13+00:00,Where is the pencil case?,pencil case,checking,,
+2026-12-08T08:07:14+00:00,Where is the pencil case?,pencil case,unsure,,
+2026-12-08T08:07:16+00:00,Where is the pencil case?,pencil case,checking,,
+2026-12-08T08:07:17+00:00,Where is the pencil case?,pencil case,unsure,,
+2026-12-08T08:07:20+00:00,Where is the pencil case?,pencil case,checking,,
+2026-12-08T08:07:21+00:00,Where is the pencil case?,pencil case,detected,middle right,729 338 1277 573
+2026-12-08T08:07:25+00:00,Where is the pencil case?,pencil case,unsure,,
+2026-12-08T08:07:26+00:00,Where is the pencil case?,pencil case,checking,,
+2026-12-08T08:07:27+00:00,Where is the pencil case?,pencil case,unsure,,
+2026-12-08T08:07:27+00:00,Where is the pencil case?,pencil case,detected,middle right,608 345 1276 577
+2026-12-08T08:07:30+00:00,Where is the pencil case?,pencil case,unsure,,
+2026-12-08T08:07:31+00:00,Where is the pencil case?,pencil case,checking,,
+2026-12-08T08:07:32+00:00,Where is the pencil case?,pencil case,unsure,,
+2026-12-08T08:07:47+00:00,Where is the pencil case?,pencil case,not_seen,,
+2026-12-08T08:07:48+00:00,Where is the pencil case?,pencil case,checking,,
+2026-12-08T08:07:50+00:00,Where is the pencil case?,pencil case,unsure,,
+2026-12-08T08:07:51+00:00,Is there a doll?,doll,checking,,
+2026-12-08T08:07:52+00:00,Is there a doll?,doll,detected,middle left,290 294 452 494
+2026-12-08T08:07:54+00:00,Is there a doll?,doll,detected,center,359 284 519 486
+2026-12-08T08:08:11+00:00,Is there a doll?,doll,unsure,,
+2026-12-08T08:08:12+00:00,Is there a doll?,doll,checking,,
+2026-12-08T08:08:13+00:00,Is there a doll?,doll,detected,center,532 271 687 469
+2026-12-08T08:08:26+00:00,Is there a doll?,doll,unsure,,
+2026-12-08T08:08:26+00:00,Is there a doll?,doll,checking,,
+2026-12-08T08:08:27+00:00,Is there a doll?,doll,unsure,,
+2026-12-08T08:08:29+00:00,Is there a doll?,doll,detected,center,531 270 688 469
+2026-12-08T08:08:35+00:00,Is there a doll?,doll,unsure,,
+2026-12-08T08:08:36+00:00,Is there a doll?,doll,checking,,
+2026-12-08T08:08:36+00:00,Is there a doll?,doll,unsure,,
+2026-12-08T08:08:38+00:00,Is there a doll?,doll,detected,center,532 271 687 469
+2026-12-08T08:08:39+00:00,Is there a doll?,doll,unsure,,
+2026-12-08T08:08:39+00:00,Is there a doll?,doll,checking,,
+2026-12-08T08:08:40+00:00,Is there a doll?,doll,detected,center,532 271 687 469
+2026-12-08T08:08:42+00:00,Is there a doll?,doll,unsure,,
+2026-12-08T08:08:43+00:00,Is there a doll?,doll,checking,,
+2026-12-08T08:08:44+00:00,Is there a doll?,doll,detected,center,531 271 688 469
+2026-12-08T08:08:48+00:00,Is there a doll?,doll,unsure,,
+2026-12-08T08:08:48+00:00,Is there a doll?,doll,checking,,
+2026-12-08T08:08:49+00:00,Is there a doll?,doll,detected,center,531 270 688 469
+2026-12-08T08:08:56+00:00,Is there a doll?,doll,unsure,,
+2026-12-08T08:08:56+00:00,Is there a doll?,doll,checking,,
+2026-12-08T08:08:57+00:00,Is there a doll?,doll,unsure,,
+2026-12-08T08:08:59+00:00,Is there a doll?,doll,detected,center,532 271 687 469
+2026-12-08T08:09:04+00:00,Is there a doll?,doll,unsure,,
+2026-12-08T08:09:05+00:00,Is there a doll?,doll,checking,,
+2026-12-08T08:09:06+00:00,Is there a doll?,doll,detected,center,532 271 687 469
+2026-12-08T08:09:22+00:00,Is there a doll?,doll,unsure,,
+2026-12-08T08:09:22+00:00,Is there a doll?,doll,checking,,
+2026-12-08T08:09:23+00:00,Is there a doll?,doll,detected,center,532 271 688 469
+2026-12-08T08:09:24+00:00,Is there a doll?,doll,unsure,,
+2026-12-08T08:09:25+00:00,Is there a doll?,doll,checking,,
+2026-12-08T08:09:26+00:00,Is there a doll?,doll,unsure,,
+2026-12-08T08:09:27+00:00,Is there a doll?,doll,detected,center,531 270 688 469
+2026-12-08T08:10:00+00:00,Is there a doll?,doll,unsure,,
+2026-12-08T08:10:01+00:00,Is there a doll?,doll,checking,,
+2026-12-08T08:10:02+00:00,Is there a doll?,doll,detected,center,532 271 688 469
+2026-12-08T08:10:07+00:00,Is there a doll?,doll,unsure,,
+2026-12-08T08:10:08+00:00,Is there a doll?,doll,checking,,
+2026-12-08T08:10:09+00:00,Is there a doll?,doll,unsure,,
+2026-12-08T08:10:10+00:00,Is there a doll?,doll,detected,center,532 271 687 469
+2026-12-08T08:10:14+00:00,Is there a doll?,doll,unsure,,
+2026-12-08T08:10:15+00:00,Is there a doll?,doll,checking,,
+2026-12-08T08:10:16+00:00,Is there a doll?,doll,detected,center,532 271 687 469
+2026-12-08T08:12:11+00:00,Is there a doll?,doll,unsure,,
+2026-12-08T08:12:11+00:00,Is there a doll?,doll,checking,,
+2026-12-08T08:12:12+00:00,Is there a doll?,doll,detected,center,532 270 688 469
+2026-12-08T08:14:25+00:00,Is there a doll?,doll,unsure,,
+2026-12-08T08:14:26+00:00,Is there a doll?,doll,checking,,
+2026-12-08T08:14:27+00:00,Is there a doll?,doll,detected,center,532 270 688 469
+2026-12-08T08:14:58+00:00,Is there a doll?,doll,unsure,,
+2026-12-08T08:14:59+00:00,Is there a doll?,doll,checking,,
+2026-12-08T08:15:00+00:00,Is there a doll?,doll,detected,center,532 269 689 469
+2026-12-08T08:15:37+00:00,Is there a doll?,doll,unsure,,
+2026-12-08T08:15:37+00:00,Is there a doll?,doll,checking,,
+2026-12-08T08:15:39+00:00,Is there a doll?,doll,detected,center,532 270 688 469
+2026-12-08T08:16:14+00:00,Is there a doll?,doll,unsure,,
+2026-12-08T08:16:14+00:00,Is there a doll?,doll,checking,,
+2026-12-08T08:16:16+00:00,Is there a doll?,doll,detected,center,529 270 685 470
+2026-12-08T08:16:21+00:00,Is there a doll?,doll,unsure,,
+2026-12-08T08:16:22+00:00,Is there a doll?,doll,checking,,
+2026-12-08T08:16:23+00:00,Is there a doll?,doll,detected,center,528 270 686 470
+2026-12-08T08:16:24+00:00,Is there a doll?,doll,unsure,,
+2026-12-08T08:16:25+00:00,Is there a doll?,doll,checking,,
+2026-12-08T08:16:26+00:00,Is there a doll?,doll,detected,center,528 270 686 469
+2026-12-08T08:16:45+00:00,Is there a doll?,doll,unsure,,
+2026-12-08T08:16:46+00:00,Is there a doll?,doll,checking,,
+2026-12-08T08:16:47+00:00,Is there a doll?,doll,detected,center,529 270 685 469

@@ -1,0 +1,29 @@
+# Python environments and tool caches
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+.venv/
+venv/
+
+# Per-machine settings, secrets and recordings
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+/.vscode/
+/recordings/
+/runs/
+/session.jsonl
+/current-view.jpg
+
+# Downloaded models too large for Git, plus installed Python packages
+/models/speech/*.pt
+/models/text/*.ts
+/models/text/tokenizer/
+/models/ViT-B-16.pt
+/models/grounding-dino-tiny/
+# Optional reference checkout of the upstream YOLOE authors' repository
+/models/yoloe/
+.cache/

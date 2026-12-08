@@ -1,0 +1,39 @@
+utc,request,target,answer,location,box_xyxy_px
+2026-12-08T07:33:59+00:00,Is there a pen?,pen,checking,,
+2026-12-08T07:34:01+00:00,Is there a pen?,pen,detected,lower middle,487 613 1197 683
+2026-12-08T07:35:22+00:00,Where is the mouse?,mouse,checking,,
+2026-12-08T07:35:23+00:00,Where is the mouse?,mouse,detected,lower middle,383 471 758 631
+2026-12-08T07:35:26+00:00,Where is the mouse?,mouse,unsure,,
+2026-12-08T07:35:27+00:00,Where is the mouse?,mouse,checking,,
+2026-12-08T07:35:28+00:00,Where is the mouse?,mouse,detected,lower middle,383 471 758 631
+2026-12-08T07:35:43+00:00,Where is the mouse?,mouse,unsure,,
+2026-12-08T07:35:43+00:00,Where is the mouse?,mouse,checking,,
+2026-12-08T07:35:44+00:00,Where is the mouse?,mouse,detected,lower middle,383 470 758 631
+2026-12-08T07:35:45+00:00,Where is the mouse?,mouse,unsure,,
+2026-12-08T07:35:46+00:00,Where is the mouse?,mouse,checking,,
+2026-12-08T07:35:47+00:00,Where is the mouse?,mouse,detected,lower middle,383 471 758 631
+2026-12-08T07:35:50+00:00,Where is the mouse?,mouse,unsure,,
+2026-12-08T07:35:50+00:00,Where is the mouse?,mouse,checking,,
+2026-12-08T07:35:51+00:00,Where is the mouse?,mouse,detected,lower middle,383 471 759 631
+2026-12-08T07:35:54+00:00,Where is the mouse?,mouse,unsure,,
+2026-12-08T07:35:55+00:00,Where is the mouse?,mouse,checking,,
+2026-12-08T07:35:56+00:00,Where is the mouse?,mouse,detected,lower middle,383 471 759 631
+2026-12-08T07:36:01+00:00,Where is the mouse?,mouse,unsure,,
+2026-12-08T07:36:01+00:00,Where is the mouse?,mouse,checking,,
+2026-12-08T07:36:02+00:00,Where is the mouse?,mouse,detected,lower middle,383 471 759 631
+2026-12-08T07:36:15+00:00,Where is the mouse?,mouse,unsure,,
+2026-12-08T07:36:16+00:00,Where is the mouse?,mouse,checking,,
+2026-12-08T07:36:17+00:00,Where is the mouse?,mouse,detected,lower middle,383 471 758 631
+2026-12-08T07:37:35+00:00,Where is the mouse?,mouse,unsure,,
+2026-12-08T07:37:36+00:00,Where is the mouse?,mouse,checking,,
+2026-12-08T07:37:37+00:00,Where is the mouse?,mouse,detected,lower middle,382 471 758 631
+2026-12-08T07:38:22+00:00,Where is the mouse?,mouse,unsure,,
+2026-12-08T07:38:23+00:00,Where is the mouse?,mouse,checking,,
+2026-12-08T07:38:24+00:00,Where is the mouse?,mouse,detected,lower middle,383 470 759 631
+2026-12-08T07:38:26+00:00,Is there a pencil?,pencil,unsure,,
+2026-12-08T07:38:29+00:00,Where is the pencil case?,pencil case,checking,,
+2026-12-08T07:38:30+00:00,Where is the pencil case?,pencil case,detected,middle right,883 345 1276 602
+2026-12-08T07:38:33+00:00,Where is the computer mouse?,mouse,checking,,
+2026-12-08T07:38:34+00:00,Where is the computer mouse?,mouse,detected,lower middle,383 470 759 631
+2026-12-08T07:38:36+00:00,Is there a doll?,doll,checking,,
+2026-12-08T07:38:37+00:00,Is there a doll?,doll,detected,center,653 272 795 472

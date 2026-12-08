@@ -1,0 +1,11 @@
+request,expected,selected,selector,correct
+Find the cup,cup family,cup,keywords,1
+Find my mug,cup family,cup,keywords,1
+Find something I can drink from,cup family,cup,keywords,1
+I am thirsty,cup family,cup,keywords,1
+Find something I can sip from,cup family,cup,keywords,1
+Find the scissors,NONE,NONE,keywords,1
+Find the keyboard,NONE,NONE,keywords,1
+Find the banana,NONE,NONE,keywords,1
+Find the book,NONE,NONE,keywords,1
+Find the stapler,NONE,NONE,keywords,1

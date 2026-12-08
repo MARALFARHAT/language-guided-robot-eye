@@ -1,0 +1,4 @@
+ultralytics==8.4.36
+opencv-python==4.13.0.92
+pyserial==3.5
+anthropic==1.11.0
